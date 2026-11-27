@@ -1,0 +1,238 @@
+
+.contact-section {
+  padding: 110px 8%;
+  background: #102D21;
+  color: #F5F4EF;
+}
+
+.contact-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 65px;
+}
+
+.contact-eyebrow {
+  color: #D9A441;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.contact-heading h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.15;
+  margin-top: 20px;
+}
+
+.contact-heading h2 span {
+  color: #D9A441;
+}
+
+.contact-heading > p {
+  max-width: 570px;
+  margin: 20px auto 0;
+  color: #B9C8BE;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 65px;
+  align-items: start;
+}
+
+.contact-details {
+  padding-top: 25px;
+}
+
+.contact-details-label {
+  color: #D9A441;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.contact-details h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 37px;
+  line-height: 1.2;
+  margin-top: 20px;
+}
+
+.contact-details > p {
+  color: #B9C8BE;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-top: 18px;
+  max-width: 380px;
+}
+
+.contact-info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 27px;
+  margin-top: 45px;
+}
+
+.contact-info-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.contact-icon {
+  width: 48px;
+  height: 48px;
+  background: #1D4834;
+  color: #D9A441;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-icon svg {
+  width: 20px;
+}
+
+.contact-info-item div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact-info-item small {
+  color: #93A99A;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.contact-info-item div > span {
+  color: #F5F4EF;
+  font-size: 14px;
+}
+
+.contact-form {
+  background: #F5F4EF;
+  color: #102D21;
+  padding: 40px;
+}
+
+.contact-form-heading h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 27px;
+}
+
+.contact-form-heading p {
+  color: #68756C;
+  font-size: 13px;
+  margin-top: 9px;
+}
+
+.contact-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 23px 18px;
+  margin-top: 32px;
+}
+
+.contact-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.contact-field label {
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.contact-field input,
+.contact-field select,
+.contact-field textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #DDE2DB;
+  background: white;
+  color: #202923;
+  font-size: 12px;
+  outline: none;
+  border-radius: 0;
+}
+
+.contact-field input:focus,
+.contact-field select:focus,
+.contact-field textarea:focus {
+  border-color: #B98632;
+}
+
+.contact-field textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.contact-message-field {
+  grid-column: 1 / -1;
+}
+
+.contact-submit {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 25px;
+  padding: 17px;
+  border: none;
+  background: #D9A441;
+  color: #102D21;
+  font-size: 13px;
+  font-weight: 800;
+  transition: 0.3s ease;
+}
+
+.contact-submit:hover {
+  background: #EAC16E;
+  transform: translateY(-2px);
+}
+
+.contact-form-note {
+  display: block;
+  text-align: center;
+  margin-top: 17px;
+  color: #7B887F;
+  font-size: 11px;
+}
+
+@media (max-width: 850px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .contact-details {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-section {
+    padding: 75px 6%;
+  }
+
+  .contact-form {
+    padding: 27px 20px;
+  }
+
+  .contact-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-message-field {
+    grid-column: auto;
+  }
+}

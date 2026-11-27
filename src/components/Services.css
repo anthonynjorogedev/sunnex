@@ -1,0 +1,141 @@
+
+.services-section {
+  padding: 110px 8%;
+  background: #102D21;
+  color: #F5F4EF;
+}
+
+.services-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.services-eyebrow {
+  color: #D9A441;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.services-heading h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.12;
+  margin-top: 20px;
+}
+
+.services-heading h2 span {
+  color: #D9A441;
+}
+
+.services-heading > p {
+  max-width: 390px;
+  color: #B9C8BE;
+  font-size: 15px;
+  line-height: 1.9;
+  padding-bottom: 5px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  background: #183C2C;
+  border: 1px solid rgba(255,255,255,0.09);
+  padding: 35px 30px;
+  min-height: 340px;
+  display: flex;
+  flex-direction: column;
+  transition: 0.35s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  border-color: #D9A441;
+  background: #1D4834;
+}
+
+.service-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #D9A441;
+  margin-bottom: 42px;
+}
+
+.service-card-top > span {
+  font-size: 13px;
+  color: #93A99A;
+  letter-spacing: 2px;
+}
+
+.service-tag {
+  color: #D9A441;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.service-card h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 23px;
+  margin-top: 13px;
+  line-height: 1.3;
+}
+
+.service-card > p {
+  color: #B9C8BE;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-top: 13px;
+}
+
+.service-link {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #E5B75F;
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: auto;
+  padding-top: 25px;
+}
+
+.service-link svg {
+  transition: transform 0.3s ease;
+}
+
+.service-link:hover svg {
+  transform: translate(4px, -4px);
+}
+
+@media (max-width: 900px) {
+  .services-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .services-section {
+    padding: 75px 6%;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    min-height: 310px;
+  }
+}
